@@ -1,0 +1,13 @@
+# Visual Studio hidden folders and temporary files
+.vs/
+out/
+debug/
+release/
+
+# Compiled Object files
+*.o
+*.obj
+
+# Executables
+converter
+converter.exe
